@@ -95,9 +95,7 @@ The platform combines AI technology, voice assistance, digital patient records, 
 
 1. Clone the repository:
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+https://github.com/jsaniya-codes/ASHA-sakhi2.git
 
 2. Open the project folder:
 
