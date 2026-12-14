@@ -81,7 +81,7 @@ The platform combines AI technology, voice assistance, digital patient records, 
 
 ## 🚀 Live Deployment
 
-**Live Application:** [Add your Vercel deployment URL here]
+**Live Application:** asha-sakhi2.vercel.app
 
 ## 💻 Getting Started
 
